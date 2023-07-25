@@ -1,5 +1,3 @@
-# Editar publicaciones
-
 ## Comunicarse con el usuario
 ### HubSpot:
 HubSpot ofrece una funcionalidad de mensajes que te permite interactuar con tus usuarios de manera más cercana y efectiva. A continuación, te mostramos cómo abrir el panel de mensajes y acceder a la bandeja de entrada.
@@ -22,6 +20,7 @@ Si no hay conversaciones, verás el mensaje `No hay conversaciones` en la pantal
 A medida que nuevos mensajes lleguen, se agregarán a la bandeja de entrada automáticamente. Así que asegúrate de revisarla regularmente para estar al tanto de las últimas interacciones con los usuarios.
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/95330a8e-99be-4082-a34d-f293e6853a53)
 
+# Editar publicaciones
 
 ## Nuestros proyectos
 El Administrador tiene la opción de editar las publicaciones desde Sanity, entrando en "Proyectos", donde podrán editar el tipo de gestión, la imagen, título del proyecto y su contenido.
