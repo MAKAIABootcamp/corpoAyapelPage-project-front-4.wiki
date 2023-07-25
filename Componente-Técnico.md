@@ -18,6 +18,7 @@ Esta aplicación web, está construida con:
 
 ## Editar publicaciones
 El cliente tiene la opción de poder editar todas las publicaciones, noticias, link, documentos de la página, entrando desde el navbar en "Ayapel", seguido de "Administración" al registrarse con el usuario y contraseña, tendrán la siguiente página
+
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/88bc63ca-b2a3-484a-820f-bfd3df4f33e2" alt="snow" width="1000" height="550">
 
 ## Comunicarse con Corpo Ayapel
