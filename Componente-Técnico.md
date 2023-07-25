@@ -16,11 +16,6 @@ Esta aplicación web, está construida con:
 
 # Características
 
-## Editar publicaciones
-El Administrador tiene la opción de poder editar o cambiar una noticia, foto, texto, link, documentos, entrando desde el navbar en "Ayapel", seguido de "Administración" al registrarse con el usuario y contraseña, tendrán la siguiente página
-
-<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/88bc63ca-b2a3-484a-820f-bfd3df4f33e2" alt="snow" width="1000" height="550">
-
 ## Comunicarse con Corpo Ayapel
 los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de mensaje, se abrirá un chat y de esta forma tener una comunicación directa con la empresa.
 
