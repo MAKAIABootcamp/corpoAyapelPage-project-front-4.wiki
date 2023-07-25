@@ -22,7 +22,8 @@ El cliente tiene la opción de poder editar todas las publicaciones, noticias, l
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/88bc63ca-b2a3-484a-820f-bfd3df4f33e2" alt="snow" width="1000" height="550">
 
 ## Comunicarse con Corpo Ayapel
-los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de mensaje, se abrirá un chat y de esta forma tener una comunicación directa con la empresa
+los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de mensaje, se abrirá un chat y de esta forma tener una comunicación directa con la empresa.
+
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/aa6e9983-01e2-49b2-ae09-660050209f4d" alt="snow" width="350" height="400">
 
 # Nuestros proyectos
