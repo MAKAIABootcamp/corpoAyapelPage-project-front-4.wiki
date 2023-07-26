@@ -16,15 +16,72 @@ Esta aplicación web, está construida con:
 
 # Características
 
-## Comunicarse con Corpo Ayapel
+## Comunicarse con Corpo Ayapel 
+### * Usuario regular
+
 los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de mensaje, se abrirá un chat y de esta forma tener una comunicación directa con la empresa.
 
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/aa6e9983-01e2-49b2-ae09-660050209f4d" alt="snow" width="350" height="400">
 
+## Comunicarse con el usuario
+### * Usuario Administrador
+
+Accede a tu cuenta de HubSpot utilizando tus credenciales de inicio de sesión.
+
+Una vez dentro de HubSpot, dirígete a la sección de `conversaciones` en la barra de navegación superior, busca y selecciona la opción `bandeja de entrada` en el menú lateral izquierdo.
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/4bf3f274-1bfc-4732-908e-8598e2f16338)
+
+Ahora estarás en la interfaz principal de la bandeja de entrada.
+Si no hay conversaciones, verás el mensaje `No hay conversaciones` en la pantalla.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/c4575aac-ba29-4801-823e-062550e54b10)
+
+1. Si un usuario envía un mensaje, la página de HubSpot enviará una alerta para que estés al tanto de las necesidades de los usuarios.
+2. Para responder a un mensaje, haz clic en la conversación correspondiente en la bandeja de entrada.
+3. Utiliza las herramientas de la interfaz para redactar y enviar tus respuestas de manera rápida y sencilla.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/2248bd7f-cc0d-499b-8ee7-517b36a7a2e7)
+
+A medida que nuevos mensajes lleguen, se agregarán a la bandeja de entrada automáticamente. Así que asegúrate de revisarla regularmente para estar al tanto de las últimas interacciones con los usuarios.
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/95330a8e-99be-4082-a34d-f293e6853a53)
+
+
+# Editar publicaciones
+### * Usuario Administrador
+
+busca y localiza el menú de navegación, busca y haz clic en el enlace `Ayapel`, Al hacer clic se abrirá una nueva ventana llamada `Administraccion` la cual te llevara al sitio de administración.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/fe7f198e-ff91-4485-8a5e-acefc01d6778)
+
+Una vez en el área de administración, se te solicitará que inicies sesión con tu cuenta de administrador, después de iniciar sesión, serás redirigido al Panel de Administración de Sanity. Aquí tendrás acceso a todas las herramientas de edición y gestión del contenido de tu sitio web.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/1ad07704-8a9a-4300-bdd0-a62d211237d5)
+
+
 # Nuestros proyectos
-En este apartado el usuario puede ver enlistado las tres líneas estratégicas: social, ambiental y económica.
+### * Usuario regular
+
+En este apartado, los usuarios encontrarán tres tarjetas estratégicas que resumen las líneas fundamentales del enfoque de la empresa: social, ambiental y económica. Cada una de estas tarjetas está diseñada para brindar una visión clara y concisa de los pilares fundamentales.
+Estas tres tarjetas proporcionan una visión panorámica de la empresa y sus pilares fundamentales. Los usuarios podrán obtener una comprensión rápida y completa de la estrategia en áreas clave: social, ambiental y económica
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/bd579b06-857e-498b-a487-31039c7554c0)
+
+### * Usuario administrador
+
+Como se mencionó anteriormente, en el Panel de Administración de Sanity, para editar la información de un proyecto, sigue estos pasos:
+1. Busca la sección `Proyectos` en el menú.
+2. En esta sección, podrás ver una lista de proyectos disponibles.
+3. Para editar el título del tipo de gestión, la imagen, título y contenido del proyecto, selecciona el proyecto que deseas modificar.
+4. Si deseas cambiar la imagen del proyecto, tienes dos opciones:
+* Haz clic en los tres puntos junto a la imagen actual y selecciona `Upload` para agregar una imagen desde tu escritorio.
+* Si prefieres usar una imagen del banco de imágenes de Sanity, haz clic en los tres puntos junto a la imagen actual y selecciona `Select`. Luego, escoge la imagen de tu preferencia de la colección disponible.
+
+Para cambiar el título y el texto de un proyecto, simplemente haz clic en el texto que desees modificar, y listo. Una vez que hayas realizado las modificaciones necesarias en el proyecto, el botón `Publish` cambiará de color, pasando de gris a verde. Luego, haz clic en el botón `Publish` y recibirás una notificación confirmando la publicación exitosa.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/51e15f16-1cfc-445c-a1cd-c914ece62d7c" alt="snow" width="1000" height="550">
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/45fc4ac7-a9fd-4677-a844-00ec79e28fc8" alt="snow" width="1000" height="550">
+
 
 # Últimas noticias
 En esta sección el usuario puede ver enlistado la ultimas noticias de Corpo Ayapel, también podrá compartir estas noticias en las diferentes redes sociales como Facebook, WhatsApp y Twitter, también tiene la opción de ver más detalles acerca de la noticia.
