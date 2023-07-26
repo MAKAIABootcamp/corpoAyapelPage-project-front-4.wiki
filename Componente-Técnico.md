@@ -212,12 +212,20 @@ La persona selecciona primero el tipo de donación que desea, si es mensual, ing
 Para las donaciones única vez, primero el usuario selecciona la opción donar única vez, selecciona el monto que desea donar, desde las opciones o ingresando la cantidad en el campo que se habilita al hacer click sobre el botón "otro valor" cuando ya hay un valor seleccionado se habilita el botón de pagar con epayco, al dar click se despliega un menú que en primer lugar solicita ingresar un correo electrónico, seguidamente se activa la opción de seleccionar el medio pago, entre los cuales puede seleccionar tarjeta débito o crédito y pago por PSE, si selecciona tarjeta de crédito, debe diligenciar el nombre tal como aparece en la tarjeta, el número de la TDC, las fechas y año de vencimiento y el código de verificación, si es una tarjeta válida puede continuar al siguiente formulario en el cual debe completar la información de usuario como tipo y número de documento, teléfono, país, ciudad y dirección
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/4d2172a8-8bd9-4271-aa74-417498be873c)
 
+### * Usuario Administrador
+
+Para cambiar el valor de cada monto en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Monto de donaciones`.
+2.  En esta sección, encontrarás la lista de los montos de donaciones actuales.
+3.  Para editar, tienes un par de opciones de modificación:
+* Modificar la cantidad de cada monto de donación.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/83e98a69-029d-4e57-8b09-e7329544f0f8" alt="snow" width="1000" height="480">
+
+
 ## Cancelar Suscripción
 ### * Usuario regular/Donador
 
 Para realizar la cancelación de una suscripción el usuario puede acceder a través de un enlace que está al pie del boton donar ahora en la sección de dponaciones, al hacer click en cancelar se despliega una ventana que solicitará ingresar el correo electrónico con el cual se registro la suscripción, una vez verificado, una notificación indicará el estado de la solicitud, igualmente se notificará en caso de ingresar un correo erroneo
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/7e602222-d414-4183-a5f2-08bdb3dcbdd6)
-
-
- 
