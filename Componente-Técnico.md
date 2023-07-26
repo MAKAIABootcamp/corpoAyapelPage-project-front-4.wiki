@@ -229,3 +229,15 @@ Para cambiar el valor de cada monto en el Panel de Administración de Sanity, si
 Para realizar la cancelación de una suscripción el usuario puede acceder a través de un enlace que está al pie del boton donar ahora en la sección de dponaciones, al hacer click en cancelar se despliega una ventana que solicitará ingresar el correo electrónico con el cual se registro la suscripción, una vez verificado, una notificación indicará el estado de la solicitud, igualmente se notificará en caso de ingresar un correo erroneo
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/7e602222-d414-4183-a5f2-08bdb3dcbdd6)
+
+## Donadores
+### * Usuario regular
+
+En esta sección, los usuarios podrán tener acceso a información relevante sobre las donaciones en Corpo Ayapel. Podrán ver tanto la cantidad de usuarios que han realizado donaciones hasta el momento como la meta que Corpo Ayapel desea alcanzar.
+permitiendo a los usuarios estar informados sobre el progreso y el impacto de sus contribuciones en el cumplimiento de los objetivos de la organización.
+
+### * Usuario Administrador
+el administrador podra cambiar la meta de donadores desde el Panel de Administración de Sanity
+1.  Dirígete al menú y busca la sección `Donadores`.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/ec4bfea4-98b8-46c5-9a7e-01492ae2c34f" alt="snow" width="1000" height="480">
