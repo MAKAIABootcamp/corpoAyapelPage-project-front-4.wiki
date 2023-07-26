@@ -236,8 +236,53 @@ Para realizar la cancelación de una suscripción el usuario puede acceder a tra
 En esta sección, los usuarios podrán tener acceso a información relevante sobre las donaciones en Corpo Ayapel. Podrán ver tanto la cantidad de usuarios que han realizado donaciones hasta el momento como la meta que Corpo Ayapel desea alcanzar.
 permitiendo a los usuarios estar informados sobre el progreso y el impacto de sus contribuciones en el cumplimiento de los objetivos de la organización.
 
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/383c9da5-b205-405a-a071-9ab13fb1e3d6)
+
 ### * Usuario Administrador
 el administrador podra cambiar la meta de donadores desde el Panel de Administración de Sanity
 1.  Dirígete al menú y busca la sección `Donadores`.
 
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/ec4bfea4-98b8-46c5-9a7e-01492ae2c34f" alt="snow" width="1000" height="480">
+
+## Testimonios
+### * Usuario regular
+
+Palabra de los donantes: En este conmovedor apartado, podrás conocer las poderosas historias de las personas que han sido beneficiadas gracias a la generosidad de Corpo Ayapel. Aquí encontrarás testimonios auténticos que revelan cómo las vidas de estas personas han experimentado mejoras significativas gracias al apoyo brindado. Estas inspiradoras historias resaltan el impacto positivo de las donaciones y reflejan cómo Corpo Ayapel marca la diferencia en la vida de aquellos que más lo necesitan. Sumérgete en estas conmovedoras narrativas y descubre cómo cada contribución ha generado un cambio significativo en las comunidades y ha permitido transformar vidas para siempre
+
+
+### * Usuario Administrador
+
+Para editar la información de cada uno de los testimonios en el Panel de Administración de Sanity y mostrar las conmovedoras historias de las personas beneficiadas por Corpo Ayapel, sigue estos sencillos pasos:
+
+1.  Dirígete al menú y busca la sección `Testimonios`
+2.  En esta sección, encontrarás una lista de testimonios de las personas que han sido beneficiadas gracias a Corpo Ayapel
+3.  Para editar, tienes las siguientes opciones:
+* Editar el nombre de la persona.
+* Editar la imagen de la persona.
+* Editar la descripcion.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/73f4bb79-591d-46e0-ba06-e01ad6e7d685" alt="snow" width="1000" height="480">
+
+para agregar un nuevo testimonio sigue estos pasos:
+
+1. En la parte superior, donde se encuentra el listado de los testimonios, haz clic en el `icono del lápiz`.
+2. Se abrirá un formulario para que ingreses los datos del nuevo testimonio, como el nombre, la imagen y la descripción.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/d948c872-8e5f-4570-9a1d-bfcb42272052" alt="snow" width="1000" height="480">
+
+3. Una vez que hayas completado los campos del formulario, haz clic en el botón 'Publish' para publicar el testimonio y te saldra una notificacion de que se agrego correctamente.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/ef52e05a-b781-4537-9872-b491b7013e91" alt="snow" width="1000" height="480">
+
+En la página, podrás ver y navegar sin inconvenientes
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/61cc47c2-1a75-4f26-954a-44d4aa3894e8)
+
+para eliminar un testimonio solod as clic al boton `flecha hacia abajo` y te abrira una pequeña ventana a la cual le daras clic a la opcion `Delete`
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/22b461ab-cf23-4ed3-aa05-755a43888153" alt="snow" width="1000" height="480">
+
+
+
+
+
