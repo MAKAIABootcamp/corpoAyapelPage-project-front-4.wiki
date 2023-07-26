@@ -17,7 +17,7 @@ Esta aplicación web, está construida con:
 # Características
 
 ## Comunicarse con Corpo Ayapel 
-### * Usuario regular
+### *  Usuario regular
 
 los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de mensaje, se abrirá un chat y de esta forma tener una comunicación directa con la empresa.
 
@@ -176,9 +176,34 @@ Para editar o cambiar la información del apartado de `Nuestros proyectos` en el
 
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/240878c6-838d-4aa7-b136-02ebd6489ce1" alt="snow" width="1000" height="480">
 
+Para editar o cambiar la información del apartado de para cada una de las gestiones económica, ambiental y social en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Gestión`.
+2.  En esta sección, encontrarás una lista de las tres gestiones principales de la empresa: económica, ambiental y social
+3.  Para editar, tienes varias opciones de modificación:
+* Cambiar la imagen de fondo.
+* Editar el título principal.
+* Modificar el sub titulo principal el cual estara decorado.
+* Modificar el segundo titulo.
+* Modificar el texto principal.
+* Modificar el texto secundario.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/6003bf6e-7519-419d-a07b-0d7e3cdd3b71" alt="snow" width="1000" height="480">
+
+Para editar la información del apartado de cada una de las tarjetas de los proyectos para cada una de las gestiones económica, ambiental y social en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Gestión Social` `Gestión Ambiental` y `Gestión Económica` Cada una de estas secciones contiene las tarjetas de los proyectos asociados.
+2.  En cada sección, encontrarás una lista de los proyectos
+3.  Para editar, tienes un par de opciones de modificación:
+* Cambiar el titulo.
+* Cambiar el texto.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/f2749669-3953-47cc-8355-e1e6435a70c9)
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/8eb9b705-9f12-42de-80fa-380af5d4a7ac" alt="snow" width="1000" height="480">
 
 
 ## Donaciones
+### * Usuario regular/Donador
+
 * Donación mensual
 La persona selecciona primero el tipo de donación que desea, si es mensual, ingresa un correo electrónico y confirma el método de pago que es tarjeta de crédito, luego el 2 paso es diligenciar los datos de la tarjeta, nombre cómo aparece en la TDC el número de la TDC la fecha y año de vencimiento y el dígito de verificación, si los datos son correctos continua al 3 paso diligenciar información del usuario, nombre y apellido, tipo y número de documento como obligatorio y celular opcional, luego confirma y espera la notificación, si la suscripción se ha creado aparece una ventana para confirmar que el cobro se ejecute
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/c292d80b-e1e0-4c77-8c12-4b661e6339bd)
@@ -186,5 +211,13 @@ La persona selecciona primero el tipo de donación que desea, si es mensual, ing
 * Donación única vez
 Para las donaciones única vez, primero el usuario selecciona la opción donar única vez, selecciona el monto que desea donar, desde las opciones o ingresando la cantidad en el campo que se habilita al hacer click sobre el botón "otro valor" cuando ya hay un valor seleccionado se habilita el botón de pagar con epayco, al dar click se despliega un menú que en primer lugar solicita ingresar un correo electrónico, seguidamente se activa la opción de seleccionar el medio pago, entre los cuales puede seleccionar tarjeta débito o crédito y pago por PSE, si selecciona tarjeta de crédito, debe diligenciar el nombre tal como aparece en la tarjeta, el número de la TDC, las fechas y año de vencimiento y el código de verificación, si es una tarjeta válida puede continuar al siguiente formulario en el cual debe completar la información de usuario como tipo y número de documento, teléfono, país, ciudad y dirección
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/4d2172a8-8bd9-4271-aa74-417498be873c)
+
+## Cancelar Suscripción
+### * Usuario regular/Donador
+
+Para realizar la cancelación de una suscripción el usuario puede acceder a través de un enlace que está al pie del boton donar ahora en la sección de dponaciones, al hacer click en cancelar se despliega una ventana que solicitará ingresar el correo electrónico con el cual se registro la suscripción, una vez verificado, una notificación indicará el estado de la solicitud, igualmente se notificará en caso de ingresar un correo erroneo
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/7e602222-d414-4183-a5f2-08bdb3dcbdd6)
+
 
  
