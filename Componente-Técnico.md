@@ -78,21 +78,67 @@ Como se mencionó anteriormente, en el Panel de Administración de Sanity, para 
 
 Para cambiar el título y el texto de un proyecto, simplemente haz clic en el texto que desees modificar, y listo. Una vez que hayas realizado las modificaciones necesarias en el proyecto, el botón `Publish` cambiará de color, pasando de gris a verde. Luego, haz clic en el botón `Publish` y recibirás una notificación confirmando la publicación exitosa.
 
-<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/51e15f16-1cfc-445c-a1cd-c914ece62d7c" alt="snow" width="1000" height="550">
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/51e15f16-1cfc-445c-a1cd-c914ece62d7c" alt="snow" width="1000" height="480">
 
-<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/45fc4ac7-a9fd-4677-a844-00ec79e28fc8" alt="snow" width="1000" height="550">
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/45fc4ac7-a9fd-4677-a844-00ec79e28fc8" alt="snow" width="1000" height="480">
 
 
 # Últimas noticias
-En esta sección el usuario puede ver enlistado la ultimas noticias de Corpo Ayapel, también podrá compartir estas noticias en las diferentes redes sociales como Facebook, WhatsApp y Twitter, también tiene la opción de ver más detalles acerca de la noticia.
+### * Usuario regular
 
-![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/12cf71aa-4199-44ea-80da-08eeaef27547)
+En esta sección, el usuario encontrará las últimas noticias de Corpo Ayapel en una lista. Además, tendrá la posibilidad de compartir estas noticias en diversas redes sociales como Facebook, WhatsApp y Twitter. Si desea obtener más detalles acerca de alguna noticia en particular, simplemente debe hacer clic en el icono del `ojo`, lo que lo redireccionará a la página de la noticia seleccionada
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/36f6bd97-f9b4-4bd4-b1ac-68a16f0bf780)
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/1cf9a3d0-d7c0-4e28-b3b5-c70357252052)
+
+### * Usuario administrador
+
+Para editar o cambiar la información de una noticia en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Noticias`.
+2.  En esta sección, encontrarás una lista de las noticias disponibles.
+3.  Para editar una noticia, tienes varias opciones de modificación:
+* Cambiar la imagen de cabecera.
+* Editar el título de la noticia.
+* Modificar el texto introductorio.
+* Generar automáticamente un identificador haciendo clic en el botón `Generate`.
+* Establecer la fecha de publicación.
+* Modificar el contenido, que puede incluir texto, imágenes y videos.
+4. Sigue los mismos pasos mencionados anteriormente para editar cualquier otro aspecto de la noticia, como la imagen de cabecera u otros textos
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/57028def-5d00-4a7a-b8ed-c7ad95b3c128)
+
+5. Para editar o cambiar el contenido, simplemente haz clic sobre él. Si deseas agregar una imagen, sigue estos pasos:
+
+    Haz clic en la palabra Image.
+    Se abrirá una nueva ventana con las siguientes opciones:
+    * Selecciona `Upload` para agregar una imagen desde tu escritorio.
+    * Si prefieres usar una imagen del banco de imágenes de Sanity, selecciona `Select`. Luego, escoge la imagen de tu preferencia de la colección disponible.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/f04430a1-f44f-42cd-b60b-bcd9fdab9088" alt="snow" width="1000" height="480">
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/83db95e9-d64d-420e-8457-ee629a421a56" alt="snow" width="1000" height="480">
+
+6. Si deseas agregar un video, sigue estos pasos:
+
+    * Haz clic en el icono de `+`.
+    * A continuación, selecciona la opción `Link de YouTube`.
+    * Se abrirá una ventana donde podrás agregar el enlace del video de YouTube que desees incluir.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/0d5695e5-8c04-41c6-ae2e-d5e8d2088888" alt="snow" width="1000" height="480">
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/93c147be-7ce3-4dc9-bd10-156d20e8e3d2" alt="snow" width="1000" height="480">
+
 
 # Historia
+### * Usuario regular
+
 En este apartado, el usuario puede explorar la historia de Corpo Ayapel, desde su fundación hasta sus motivos y proyectos actuales.
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/5e2dfd3f-26ab-4f0a-8c2f-63000a132777)
 
 # Nuestros proyectos
+### * Usuario regular
+
 En este apartado, el usuario podrá explorar las tres diferentes iniciativas de Corpo Ayapel, las cuales están diseñadas para fomentar la participación activa de toda la comunidad. Se presentan las gestiones en las áreas ambiental, social y económica, junto con una descripción detallada de los proyectos desarrollados en cada una de ellas.
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/16907a21-da74-4157-b172-66cc5f91c269)
@@ -100,6 +146,37 @@ En este apartado, el usuario podrá explorar las tres diferentes iniciativas de 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/2b426d0e-c7c7-49d7-aa89-76ffe038e715)
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/9d37c7e3-44c0-4cef-a8c2-a66b1d858df7)
+
+
+### * Usuario Administrador
+
+Para editar o cambiar la información del carrusel en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Mas proyectos`.
+2.  En esta sección, encontrarás una lista de las tres líneas principales de la empresa: económica, ambiental y social
+3.  Para editar una de estas, tienes varias opciones de modificación:
+* Cambiar la imagen de fondo.
+* Editar el título princiapl.
+* Modificar el sub titulo principal el cual estara decorado.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/ad2cd131-5e92-4fc7-85c9-57f4b3816ab1" alt="snow" width="1000" height="480">
+
+4. Sigue los mismos pasos mencionados anteriormente en la sección de `Proyectos` para cambiar la imagen y otros texto
+
+
+Para editar o cambiar la información del apartado de `Nuestros proyectos` en el Panel de Administración de Sanity, sigue estos sencillos pasos:
+1.  Dirígete al menú y busca la sección `Nuestros proyectos`.
+2.  En esta sección, encontrarás un contenedor del proyecto
+3.  Para editar, tienes varias opciones de modificación:
+* Cambiar la imagen de fondo.
+* Editar el título.
+* Modificar el sub titulo el cual estara decorado.
+* Editar el texto principal.
+* Modificar el texto segundario.
+* cambiar la imagen representativa.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/240878c6-838d-4aa7-b136-02ebd6489ce1" alt="snow" width="1000" height="480">
+
+
 
 ## Donaciones
 * Donación mensual
