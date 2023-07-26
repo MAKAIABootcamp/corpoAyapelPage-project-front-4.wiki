@@ -1,24 +1,4 @@
-## Comunicarse con el usuario
-### HubSpot:
-HubSpot ofrece una funcionalidad de mensajes que te permite interactuar con tus usuarios de manera más cercana y efectiva. A continuación, te mostramos cómo abrir el panel de mensajes y acceder a la bandeja de entrada.
 
-Una vez dentro de HubSpot, dirígete a la sección de `conversaciones` en la barra de navegación superior, busca y selecciona la opción `bandeja de entrada` en el menú lateral izquierdo.
-
-![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/4bf3f274-1bfc-4732-908e-8598e2f16338)
-
-Ahora estarás en la interfaz principal de la bandeja de entrada.
-Si no hay conversaciones, verás el mensaje `No hay conversaciones` en la pantalla.
-
-![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/c4575aac-ba29-4801-823e-062550e54b10)
-
-1. Si un usuario envía un mensaje, la página de HubSpot enviará una alerta para que estés al tanto de las necesidades de los usuarios.
-2. Para responder a un mensaje, haz clic en la conversación correspondiente en la bandeja de entrada.
-3. Utiliza las herramientas de la interfaz para redactar y enviar tus respuestas de manera rápida y sencilla.
-
-![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/2248bd7f-cc0d-499b-8ee7-517b36a7a2e7)
-
-A medida que nuevos mensajes lleguen, se agregarán a la bandeja de entrada automáticamente. Así que asegúrate de revisarla regularmente para estar al tanto de las últimas interacciones con los usuarios.
-![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/95330a8e-99be-4082-a34d-f293e6853a53)
 
 # Editar publicaciones
 
