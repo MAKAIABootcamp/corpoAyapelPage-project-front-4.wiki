@@ -310,6 +310,13 @@ para eliminar o editar un documento desde el panel de administrador de sanity, s
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/430ecb31-36e8-474f-82b2-550dc7543b52)
 
-para agregar un nuevo documento sigue los mismo pasos que se hicieron en `Testimonios`, puedes eguir los mismo pasos tambien para eliminar un documento
+Para agregar un nuevo documento, sigue estos pasos:
+1. Ingresa el nombre del documento en el campo `Titulo del documento`.
+2. En el campo `Año del documento`, agrega el año correspondiente.
+3. Para adjuntar un archivo PDF, haz clic en el botón `Upload`, selecciona el archivo que deseas subir y confirma la carga.
+4. Finalmente, presiona el botón `Publish`, resaltado en color verde, para guardar los cambios y publicar el documento.
+
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/a603a455-0896-4665-90e1-f8ca0d0c1317" alt="snow" width="1000" height="480">
+
 
 
