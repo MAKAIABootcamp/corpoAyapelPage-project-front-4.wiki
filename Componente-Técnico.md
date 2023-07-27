@@ -24,7 +24,7 @@ los usuarios tienen la opción de enviar mensajes, al dar clic en el icono de me
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/aa6e9983-01e2-49b2-ae09-660050209f4d" alt="snow" width="350" height="400">
 
 ## Comunicarse con el usuario
-### * Usuario Administrador
+### * Usuario administrador
 
 Accede a tu cuenta de HubSpot utilizando tus credenciales de inicio de sesión.
 
@@ -47,7 +47,7 @@ A medida que nuevos mensajes lleguen, se agregarán a la bandeja de entrada auto
 
 
 # Editar publicaciones
-### * Usuario Administrador
+### * Usuario administrador
 
 busca y localiza el menú de navegación, busca y haz clic en el enlace `Ayapel`, Al hacer clic se abrirá una nueva ventana llamada `Administraccion` la cual te llevara al sitio de administración.
 
@@ -148,7 +148,7 @@ En este apartado, el usuario podrá explorar las tres diferentes iniciativas de 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/9d37c7e3-44c0-4cef-a8c2-a66b1d858df7)
 
 
-### * Usuario Administrador
+### * Usuario administrador
 
 Para editar o cambiar la información del carrusel en el Panel de Administración de Sanity, sigue estos sencillos pasos:
 1.  Dirígete al menú y busca la sección `Mas proyectos`.
@@ -212,7 +212,7 @@ La persona selecciona primero el tipo de donación que desea, si es mensual, ing
 Para las donaciones única vez, primero el usuario selecciona la opción donar única vez, selecciona el monto que desea donar, desde las opciones o ingresando la cantidad en el campo que se habilita al hacer click sobre el botón "otro valor" cuando ya hay un valor seleccionado se habilita el botón de pagar con epayco, al dar click se despliega un menú que en primer lugar solicita ingresar un correo electrónico, seguidamente se activa la opción de seleccionar el medio pago, entre los cuales puede seleccionar tarjeta débito o crédito y pago por PSE, si selecciona tarjeta de crédito, debe diligenciar el nombre tal como aparece en la tarjeta, el número de la TDC, las fechas y año de vencimiento y el código de verificación, si es una tarjeta válida puede continuar al siguiente formulario en el cual debe completar la información de usuario como tipo y número de documento, teléfono, país, ciudad y dirección
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/4d2172a8-8bd9-4271-aa74-417498be873c)
 
-### * Usuario Administrador
+### * Usuario administrador
 
 Para cambiar el valor de cada monto en el Panel de Administración de Sanity, sigue estos sencillos pasos:
 1.  Dirígete al menú y busca la sección `Monto de donaciones`.
@@ -238,7 +238,7 @@ permitiendo a los usuarios estar informados sobre el progreso y el impacto de su
 
 ![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/383c9da5-b205-405a-a071-9ab13fb1e3d6)
 
-### * Usuario Administrador
+### * Usuario administrador
 el administrador podra cambiar la meta de donadores desde el Panel de Administración de Sanity
 1.  Dirígete al menú y busca la sección `Donadores`.
 
@@ -249,8 +249,9 @@ el administrador podra cambiar la meta de donadores desde el Panel de Administra
 
 Palabra de los donantes: En este conmovedor apartado, podrás conocer las poderosas historias de las personas que han sido beneficiadas gracias a la generosidad de Corpo Ayapel. Aquí encontrarás testimonios auténticos que revelan cómo las vidas de estas personas han experimentado mejoras significativas gracias al apoyo brindado. Estas inspiradoras historias resaltan el impacto positivo de las donaciones y reflejan cómo Corpo Ayapel marca la diferencia en la vida de aquellos que más lo necesitan. Sumérgete en estas conmovedoras narrativas y descubre cómo cada contribución ha generado un cambio significativo en las comunidades y ha permitido transformar vidas para siempre
 
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/d29b44bc-7cc3-4101-a432-7e3146e57869)
 
-### * Usuario Administrador
+### * Usuario administrador
 
 Para editar la información de cada uno de los testimonios en el Panel de Administración de Sanity y mostrar las conmovedoras historias de las personas beneficiadas por Corpo Ayapel, sigue estos sencillos pasos:
 
@@ -282,7 +283,33 @@ para eliminar un testimonio solod as clic al boton `flecha hacia abajo` y te abr
 
 <img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/22b461ab-cf23-4ed3-aa05-755a43888153" alt="snow" width="1000" height="480">
 
+<img src="https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/0cb49559-acf5-4d0a-9fc5-693c7738639f" alt="snow" width="1000" height="480">
 
+## ¿Cómo puedo ayudar?
+### * Usuario regular
 
+En esta sección, descubrirás cómo cada aporte, ya sea de donadores individuales o de empresas, contribuye al progreso de Ayapel y su dedicación hacia el bienestar. También encontrarás dos formularios: uno para ser voluntario y formar parte de la transformación, y otro para las empresas que deseen unirse aportando su granito de arena
+
+## Documentos
+### * Usuario regular
+
+En esta sección, la cual se encuentra accesible desde el footer del sitio web, los usuarios encontrarán una valiosa recopilación de certificaciones e informes de Corpo Ayapel correspondientes a cada año desde el 2020. Estos documentos son pruebas tangibles del compromiso de la organización con la transparencia y el cumplimiento de sus objetivos. Aquí, los visitantes tendrán la oportunidad de explorar y revisar detalladamente el progreso y los logros alcanzados por Corpo Ayapel a lo largo de los años, lo que refuerza su enfoque en la sostenibilidad y el impacto positivo en las comunidades que sirve. La disponibilidad de estos documentos es fundamental para mantener una comunicación abierta y honesta con los donantes, colaboradores y público en general, permitiéndoles conocer de primera mano el impacto de su apoyo y la contribución al crecimiento y desarrollo del proyecto social de Corpo Ayapel
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/2a7b8873-c249-4bc1-b612-340575dc8a5e)
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/976169ec-0f4b-4dbe-bbde-f49fb6358fdf)
+
+### Usuario administrador
+
+para eliminar o editar un documento desde el panel de administrador de sanity, sigue estos pasos:
+1.  Dirígete al menú y busca la sección `Documentos`
+2.  En esta sección, encontrarás una lista de documentos de Corpo Ayapel
+3.  Para editar, tienes las siguientes opciones:
+* Titulo del documento.
+* Año del documento.
+* Documento.
+
+![imagen](https://github.com/MAKAIABootcamp/corpoAyapelPage-project-front-4/assets/99287560/430ecb31-36e8-474f-82b2-550dc7543b52)
+
+para agregar un nuevo documento sigue los mismo pasos que se hicieron en `Testimonios`, puedes eguir los mismo pasos tambien para eliminar un documento
 
 
